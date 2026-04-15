@@ -1,0 +1,81 @@
+{% extends "base.html" %}
+
+{% block title %}Home | MFA Explainer{% endblock %}
+
+{% block content %}
+  <section class="hero">
+    <div class="hero-copy">
+      <p class="eyebrow">Cybersecurity Learning Experience</p>
+      <h1>Understand multifactor authentication without the jargon.</h1>
+      <p class="hero-text">
+        Multifactor authentication, or MFA, adds extra proof that a user is really
+        who they say they are. This app explains the idea in simple language and
+        shows why using more than just a password makes accounts safer.
+      </p>
+      <div class="hero-actions">
+        <a class="button button-primary" href="#what-is-mfa">Start Learning</a>
+        <a class="button button-secondary" href="#why-it-matters">Why It Matters</a>
+      </div>
+    </div>
+
+    <div class="hero-panel">
+      <div class="panel-card">
+        <p class="panel-label">Quick Idea</p>
+        <h2>Password + one more check</h2>
+        <p>
+          MFA combines two or more checks, like a password and a code from your
+          phone, to reduce the chance of someone breaking into an account.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="info-grid" id="what-is-mfa">
+    <article class="info-card">
+      <h2>What is MFA?</h2>
+      <p>
+        MFA is a login method that asks for more than one type of verification.
+        Instead of trusting only a password, the system asks for another factor
+        such as a one-time code, app approval, or fingerprint.
+      </p>
+    </article>
+
+    <article class="info-card">
+      <h2>The Three Main Factors</h2>
+      <p>
+        Most MFA systems use a mix of something you know, something you have, or
+        something you are. Stronger security comes from combining different
+        categories rather than repeating the same kind of check.
+      </p>
+    </article>
+
+    <article class="info-card">
+      <h2>Why passwords are not enough</h2>
+      <p>
+        Passwords can be guessed, stolen, reused, or leaked in data breaches. A
+        second factor helps protect the account even if the password is exposed.
+      </p>
+    </article>
+  </section>
+
+  <section class="spotlight" id="why-it-matters">
+    <div class="spotlight-copy">
+      <p class="eyebrow">Why It Matters</p>
+      <h2>MFA creates a second barrier for attackers.</h2>
+      <p>
+        If someone learns your password, they still need the second factor. That
+        extra step can stop many common attacks and gives users a much better
+        chance of keeping their accounts secure.
+      </p>
+    </div>
+
+    <div class="steps-card">
+      <h3>Simple example</h3>
+      <ol>
+        <li>You enter your username and password.</li>
+        <li>The system asks for a one-time code from your phone.</li>
+        <li>Only after both steps are correct do you get access.</li>
+      </ol>
+    </div>
+  </section>
+{% endblock %}
